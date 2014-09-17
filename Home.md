@@ -7,6 +7,9 @@ Welcome to the curiosity-machine wiki!
 - Staging: https://obscure-fortress-8528.herokuapp.com/challenges/
 
 
+#### Manuals
+- [[Deployment Procedure]]
+
 ##### Notes
 
 - [[Dan's notes on less]]
