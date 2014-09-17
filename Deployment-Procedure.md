@@ -4,7 +4,7 @@ Deployment checklist
 ### Dependencies:
 - Install [[Heroku Toolbelt | https://toolbelt.heroku.com/osx]]
 - Git
-- Access to production repo(a heroku user with your pubkeys uploaded)
+- Access to production repo(a heroku user with your pubkeys uploaded). The user must also have permissions for the [[Curiosity Machine App|https://dashboard-next.heroku.com/apps/curiositymachine]]
 
 ### One-off setup
 
@@ -41,4 +41,4 @@ $> git push production master
 $> heroku run python manage.py migrate
 ```
 
-- if there are settings that need to be defined, set it in the [[https://dashboard-next.heroku.com/apps/curiositymachine/settings|heroku dashboard]] by clicking "Reveal Config Vars" and modifying it accordingly
+- if there are settings that need to be defined, set it in the [[Curiosity Machine App Settings|https://dashboard-next.heroku.com/apps/curiositymachine/settings]] by clicking "Reveal Config Vars" and modifying it accordingly
