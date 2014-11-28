@@ -17,7 +17,9 @@ Welcome to the curiosity-machine wiki!
 
 ##### Aditional Resources
 
-- Static Pages: privacy:https://drive.google.com/a/iridescentlearning.org/file/d/0BzCTu4UJctnWXzJ0MlpZQktwSmM/view?usp=sharing
+- Static Pages: 
+
+privacy:https://drive.google.com/a/iridescentlearning.org/file/d/0BzCTu4UJctnWXzJ0MlpZQktwSmM/view?usp=sharing
 
 parents:https://drive.google.com/a/iridescentlearning.org/file/d/0BzCTu4UJctnWcmVQQzBrV19LMWs/view?usp=sharing
 
