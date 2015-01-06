@@ -1,21 +1,25 @@
 Welcome to the curiosity-machine wiki!
 ===
 
-
 ##### Server Locations
 - Production: https://www.curiositymachine.org
 - Staging: https://curiositystaging.herokuapp.com/challenges/
 
 
 #### Manuals
+
 - [[Deployment Procedure]]
+- [[Dan's notes on less]]
+
+
+
 
 ##### Notes
 
-- [[Dan's notes on less]]
+- [Development Call Notes](https://docs.google.com/document/d/1thdgWa_TB8Zk6Zodws76UeGKe6Q1cN5l9mhHDtgXb0g/edit#heading=h.dvwzifr52dld)
 - [[Production push at August 15, 2014]]
 
-##### Aditional Resources
+##### Additional Resources
 
 - Static Pages
 - [Privacy](https://drive.google.com/a/iridescentlearning.org/file/d/0BzCTu4UJctnWXzJ0MlpZQktwSmM/view?usp=sharing)
