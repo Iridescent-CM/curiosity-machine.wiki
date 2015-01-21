@@ -11,7 +11,7 @@ Welcome to the curiosity-machine wiki!
 - [[Setting up development machine db using fixtures]]
 - [[Deployment Procedure]]
 - [[Dan's notes on less]]
-
+- [[Code Review]]
 
 
 
