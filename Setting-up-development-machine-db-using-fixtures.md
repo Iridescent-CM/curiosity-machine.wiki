@@ -136,3 +136,9 @@ Installed 13 object(s) from 1 fixture(s)
 Installed 9 object(s) from 1 fixture(s)
 
 ```
+
+or alternatively to load many at once:
+
+```
+$ python manage.py loaddata basic-users basic-challenges progress-basic-challenges
+```
