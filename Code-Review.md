@@ -31,6 +31,7 @@ As the reviewer, try to think about the proposed solution from different angles.
 - [ ] Is the code a stable base for us to keep building on?
 - [ ] Is it testable?
 - [ ] Is it well-tested?
+- [ ] Is it secure?
 
 Then, assuming the solution is appropriate, review it for function and style:
 - [ ] Verify that the code runs
