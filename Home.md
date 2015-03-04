@@ -9,6 +9,7 @@ Welcome to the curiosity-machine wiki!
 #### Manuals
 
 - [[Setting up development machine db using fixtures]]
+- [Reset QA](https://github.com/Iridescent-CM/curiosity-machine/issues/326)
 - [[Deployment Procedure]]
 - [[Dan's notes on less]]
 - [[Code Review]]
