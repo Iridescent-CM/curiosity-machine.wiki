@@ -1,9 +1,16 @@
-# Curiosity Machine 
+# Curiosity Machine Admin
+https://www.curiositymachine.org/admin/
+
+Log in with a Curiosity Machine account that has Staff access!  
+Need staff access? Send Cat your request & username. 
 
 ## Membership
+- Create a Membership
+- [Add Existing Users to a Membership](https://github.com/Iridescent-CM/curiosity-machine/wiki/Adding-Existing-Users-to-a-Membership)
+- Create Membership User Accounts with Spreadsheet Upload Tool 
 
-- [Adding Existing Users to a Membership](https://github.com/Iridescent-CM/curiosity-machine/wiki/Adding-Existing-Users-to-a-Membership)
-
+## Challenges
+- 
 
 
 
