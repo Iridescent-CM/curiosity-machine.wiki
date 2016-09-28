@@ -22,7 +22,7 @@ Back on the **Members** page, you can search for the Membership or User and will
 
 <img width="1209" alt="add-member-5" src="https://cloud.githubusercontent.com/assets/9704003/18930791/1c47776e-858f-11e6-8d4b-404ea8106521.png">
 
-#### Common Errors
+### Common Errors
 If you don’t fill out the fields, you’ll see a *This field is required* error: 
 
 <img width="1208" alt="add-member-6" src="https://cloud.githubusercontent.com/assets/9704003/18930787/1c38d416-858f-11e6-91e0-37b567c36d56.png">
