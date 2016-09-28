@@ -2,7 +2,7 @@
 https://www.curiositymachine.org/admin/
 
 Log in with a Curiosity Machine account that has Staff access!  
-Need staff access? Send Cat your request & username. 
+Need Staff access? Send Cat your request & username. 
 
 ## Membership
 - Create a Membership
