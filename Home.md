@@ -10,7 +10,7 @@ Need staff access? Send Cat your request & username.
 - Create Membership User Accounts with Spreadsheet Upload Tool 
 
 ## Challenges
-- 
+- Choose Order of DCs on Challenges Page
 
 
 
