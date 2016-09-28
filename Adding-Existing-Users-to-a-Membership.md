@@ -1,7 +1,10 @@
 You can use **Members** to add existing Educator or Student accounts to a membership individually. 
 
 ### Add a New Member
-Navigate to Members in the admin and select “Add member” :
+Navigate to Members in the admin and select “Add member”:
+
+<img width="1200" alt="add-member-1" src="https://cloud.githubusercontent.com/assets/9704003/18930484/d80efcb2-858d-11e6-8142-26031071855e.png">
+
 
 The **Membership** and **User** fields require an ID number. Use the magnifying class to choose the Membership you want to add to and the User you want to add: 
 
