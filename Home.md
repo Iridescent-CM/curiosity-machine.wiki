@@ -1,4 +1,4 @@
-# Curiosity Machine Admin
+# Curiosity Machine Admin Docs
 https://www.curiositymachine.org/admin/
 
 Log in with a Curiosity Machine account that has Staff access!  
