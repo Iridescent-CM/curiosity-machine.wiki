@@ -81,6 +81,18 @@ This will hopefully leave you with an empty, data-wise, but properly migrated da
 
 ## see what's deployed to staging
 
+If you're curious what's already in an environment, this is one way to try to figure it out. Assuming you're curious about what's deployed in a Heroku app with remote name `staging`, and you have the project in GitHub as remote name `origin`, do:
+
+```shellsession
+$ git ls-remote staging master
+b4c370226d84904b311492ff8e715b4057352ec7	    refs/heads/master
+$ git ls-remote origin | grep b4c370226d84904b311492ff8e715b4057352ec7        # copy the SHA down here after grep
+b4c370226d84904b311492ff8e715b4057352ec7	    refs/heads/123-some-cool-branch
+b4c370226d84904b311492ff8e715b4057352ec7	    refs/pull/1030/head
+```
+
+`refs/heads/some-cool-branch` tells you basically that `123-some-cool-branch` is on staging. `refs/pull/1030/head` tells you that the code in pull request #1030 in GitHub is on staging. You might get some other things, you might get nothing at all. There are ways to dig deeper; ask on Slack.
+
 ## find out what my staging remote is called on my machine
 
 ```shellsession
