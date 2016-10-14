@@ -19,7 +19,7 @@ You need to know what your [**staging remote**](#find-out-what-my-staging-remote
 Your output will not match exactly. If something goes wrong, it's a good place to look first for errors.
 
 ```shellsession
-$ git push -f staging my-branch:master
+$ git push -f staging my-branch:master        # deploy the code
 
 Counting objects: 70, done.
 Delta compression using up to 4 threads.
@@ -33,7 +33,7 @@ remote: Verifying deploy... done.
 To git@heroku.com:curiositystaging.git
  + b4c3702...1d91d86 my-branch -> master (forced update)
 
-$ heroku run python manage.py migrate -a curiositystaging
+$ heroku run python manage.py migrate -a curiositystaging        # run any pending migrations
 
 Running python manage.py migrate on ⬢ curiositystaging... up, run.9869 (Free)
 Operations to perform:
@@ -49,6 +49,16 @@ Running migrations:
 
 ## see staging error logs
 
+Something gone wrong? Try the following, or navigate to http://heroku.com, then the app (probably curiositystaging), then the Papertrail add-on. 
+
+Assuming we want to see logs for curiositystaging from the command-line, do one of the following:
+
+```shellsession
+$ heroku logs -a curiositystaging
+$ heroku logs -a curiositystaging -n 10        # to specify a number of lines to see
+$ heroku logs -a curiositystaging -t           # to update continuously, Ctrl-c to stop viewing
+```
+
 ## set up data in staging
 
 ## reset the database in staging
@@ -57,7 +67,7 @@ Running migrations:
 
 ## find out what my staging remote is called on my machine
 
-```
+```shellsession
 $ git remote -v
 cms-free	  https://git.heroku.com/curiositystaging-free.git (push)
 cms-free	  https://git.heroku.com/curiositystaging-free.git (fetch)
