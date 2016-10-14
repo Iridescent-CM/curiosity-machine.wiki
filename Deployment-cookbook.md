@@ -4,11 +4,11 @@ Cookbook of this variety, that is: https://goo.gl/epXVnK
 
 ## get help statements from the command-line tools because I don't remember the syntax or I don't know what the flags or options are doing
 
-#### Git
+### Git
 
 Try `$ git --help` for the overview, or for a subcommand like 'push' try `$ git help push` for the manual or `$ git push -h` for a brief command syntax reminder.
 
-#### Heroku toolbelt
+### Heroku toolbelt
 
 Try `$ heroku --help` for a command overview, for a subcommand like 'apps' try `$ heroku help apps`, and for a sub-subcommand like 'apps:create' try `$ heroku help apps:create`. Remember that some options, like `--app APP` are considered global across commands and will likely be omitted from specific subcommand help statements.
 
