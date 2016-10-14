@@ -61,7 +61,23 @@ $ heroku logs -a curiositystaging -t           # to update continuously, Ctrl-c 
 
 ## set up data in staging
 
+Assuming you want to use the fancy new-as-of-me-writing-this fixtures command to set up Heroku app `curiositystaging` and you're okay with erasing the data that's there, do:
+
+```shellsession
+$ heroku run python manage.py flush --noinput -a curiositystaging
+$ heroku run python manage.py fixtures staging -a curiositystaging        # or whichever fixture(s) you want
+```
+
 ## reset the database in staging
+
+If things are terrible and you just want to see if completely resetting and remigrating the database will fix it, assuming you're working in Heroku app `curiositystaging` try:
+
+```shellsession
+$ heroku pg:reset DATABASE_URL -a curiositystaging     # add --confirm curiositystaging if you don't want the "are you sure" prompt
+$ heroku run python manage.py migrate -a curiositystaging
+```
+
+This will hopefully leave you with an empty, data-wise, but properly migrated database. See [this section](#set-up-data-in-staging) for data setup help.
 
 ## see what's deployed to staging
 
