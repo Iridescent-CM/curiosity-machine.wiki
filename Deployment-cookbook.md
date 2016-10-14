@@ -108,3 +108,37 @@ staging	 git@heroku.com:curiositystaging.git (push)
 ```
 
 Heroku remotes will look like `https://git.heroku.com/curiositystaging-free.git` or `git@heroku.com:curiositystaging.git` where the app names are `curiositystaging-free` and `curiositystaging` respectively. The **remote name** is the thing in the left column, `cms-free` and `staging` for this example.
+
+## find out what Heroku apps I can see
+
+```shellsession
+$ heroku apps
+=== stenington@gmail.com Apps
+attendance-demo
+badgecub
+badgecub-stage
+cubot-containment-unit
+curiositystaging-free
+curiositystaging-mike
+discovery-anim
+fierce-earth-7052
+murmuring-eyrie-8016
+murmuring-scrubland-1921
+ob-directory
+obr-test
+openbadges-ux-changes
+petulant-octo-happiness
+still-earth-95104
+whispering-citadel-2771
+
+=== Collaborated Apps
+curiositymachine      services@iridescentlearning.org
+curiositystaging      services@iridescentlearning.org
+httpsify              varmaa@gmail.com
+technovation          info@technovationchallenge.org
+technovation-qa       info@technovationchallenge.org
+technovation-staging  info@technovationchallenge.org
+technovation-test     info@technovationchallenge.org
+```
+
+Heroku app names don't vary from person to person, like git remote names can.
