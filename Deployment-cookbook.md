@@ -14,7 +14,38 @@ Try `$ heroku --help` for a command overview, for a subcommand like 'apps' try `
 
 ## deploy to staging
 
-You need to know what your **staging remote** is named on your machine (or wherever you're deploying from), and something to specify what to deploy, like a branch name or SHA.
+You need to know what your [**staging remote**](#find-out-what-my-staging-remote-is-called-on-my-machine) is named on your machine (or wherever you're deploying from), the **Heroku app name**, and something to specify what to deploy, like a **branch name** or SHA. For this example, let's pretend we're deploying a branch named `my-branch` to Heroku app `curiositystaging`, which we have at a remote named `staging`.
+
+Your output will not match exactly. If something goes wrong, it's a good place to look first for errors.
+
+```shellsession
+$ git push -f staging my-branch:master
+
+Counting objects: 70, done.
+Delta compression using up to 4 threads.
+Compressing objects: 100% (70/70), done.
+... a bunch more output here ...
+remote: -----> Launching...
+remote:        Released v118
+remote:        https://curiositystaging.herokuapp.com/ deployed to Heroku
+remote: 
+remote: Verifying deploy... done.
+To git@heroku.com:curiositystaging.git
+ + b4c3702...1d91d86 my-branch -> master (forced update)
+
+$ heroku run python manage.py migrate -a curiositystaging
+
+Running python manage.py migrate on ⬢ curiositystaging... up, run.9869 (Free)
+Operations to perform:
+  Synchronize unmigrated apps: django_summernote, password_reset, staticflatpages, widget_tweaks, curiositymachine, compressor, s3direct, staticfiles, django_rq, django_bleach, messages
+  Apply all migrations: units, contenttypes, cmcomments, auth, sessions, admin, memberships, sites, profiles, images, challenges, videos, flatpages, groups
+Synchronizing apps without migrations:
+  Creating tables...
+    Running deferred SQL...
+  Installing custom SQL...
+Running migrations:
+  No migrations to apply.
+```
 
 ## see staging error logs
 
