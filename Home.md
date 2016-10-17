@@ -11,6 +11,7 @@ Need Staff access? Send Cat your request & username.
 
 ## Challenges
 - Choose Order of DCs on Challenges Page
+- Set DCs to Draft, Free, and/or Core
 
 
 
