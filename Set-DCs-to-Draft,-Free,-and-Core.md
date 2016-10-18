@@ -37,7 +37,7 @@ DCs marked as **Core** will automatically show up in the [Free Challenges filter
 
 ### No Flag Selected
   
-If none of these flags are selected, the DC will be visible on CM through the Challenge page & users will be able to see the [DC Inspiration Page](https://www.curiositymachine.org/challenges/111/) but will **not** be able to access the EDP or the Guide unless the DC is part of their membership. 
+If none of these flags are selected, the DC will be visible on CM through the [Challenges page](https://www.curiositymachine.org/challenges/) & users will be able to see the [DC Inspiration Page](https://www.curiositymachine.org/challenges/111/). Users will **not** be able to access the EDP or the Guide unless the DC is part of their membership. 
   
 ### Pro Tips
   
