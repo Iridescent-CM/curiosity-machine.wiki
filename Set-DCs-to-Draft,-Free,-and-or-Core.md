@@ -12,20 +12,25 @@ Use **Draft** when you want to
 - add a new DC and view it on the site before publishing
 - share in progress DCs with the team or partners for feedback
 - create a DC that you want a direct link for, but don't want it to show up on the [Challenges page](https://www.curiositymachine.org/challenges/)
+  
+  
 
 ### Free
   
 **Free** DCs are accessible to all users, whether or not they are in a membership. If a DC is marked **Free**, all logged in users will be able to see the DC Inspiration page, the full EDP, and the Guide with Instructional and Content Videos. Students will be able to post their progress to the EDP, and Educators and Parents will be able to download the Educator Resources for the DC (if there are any). 
 
   
+  
+  
 ### Core
 
-We created the **Core** challenge type to distinguish between our 5 Free Challenges and other DCs that are marked as **Free** -- in particular, we have the Boeing challenges that we're marking Free through Summer of 2017. 
+We created the **Core** challenge type to distinguish between our 5 Free Challenges and other DCs that are marked as **Free** -- currently, we have the 20+ Boeing challenges that we're marking **Free** through Summer of 2017.
 
-DCs marked as **Core** will automatically show up in the [Free Challenges filter](https://www.curiositymachine.org/challenges/?free=1#challenges) 
+DCs marked as **Core** will automatically show up in the [Free Challenges filter] (https://www.curiositymachine.org/challenges/?free=1#challenges):
 
 ![image](https://cloud.githubusercontent.com/assets/9704003/19497149/950fe340-9550-11e6-95ec-77fda1663647.png)
 
+**Core** DCs will also eventually show up on the Educator dashboard -- will update when that's live. 
   
 
 ### No Flag Selected
@@ -34,5 +39,10 @@ If none of these flags are selected, the DC will be visible on CM through the Ch
   
 ### Pro Tips
   
+Change the flags for multiple DCs at one by selecting DCs and using the *Action* dropdown menu on the **Challenges** admin page: 
+  
 ![image](https://cloud.githubusercontent.com/assets/9704003/19486759/41d530d4-9525-11e6-98af-6a0e89449cb0.png)
 
+Use the *Filter* toolbar on the right side of the admin to view DCs with certain flags: 
+
+![image](https://cloud.githubusercontent.com/assets/9704003/19497482/1b2c6f4c-9552-11e6-9b70-0a43d877cd5a.png)
