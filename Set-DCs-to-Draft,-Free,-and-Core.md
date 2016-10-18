@@ -17,7 +17,7 @@ Use **Draft** when you want to
 
 ### Free
   
-**Free** DCs are accessible to all users, whether or not they are in a membership. If a DC is marked **Free**, all logged in users will be able to see the DC Inspiration page, the full EDP, and the Guide with Instructional and Content Videos. Students will be able to post their progress to the EDP, and Educators and Parents will be able to download the Educator Resources for the DC (if there are any). 
+**Free** DCs are accessible to all users, whether or not they are in a membership. If a DC is marked as **Free**, all logged in users will be able to see the DC Inspiration page, the full EDP, and the Guide with Instructional and Content Videos. Students will be able to post their progress to the EDP, and Educators and Parents will be able to download the Educator Resources for the DC (if there are any). 
 
   
   
