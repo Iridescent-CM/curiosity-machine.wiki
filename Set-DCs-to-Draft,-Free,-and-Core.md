@@ -24,7 +24,9 @@ Use **Draft** when you want to
   
 ### Core
 
-We created the **Core** challenge type to distinguish between our 5 Free Challenges and other DCs that are marked as **Free** -- currently, we have the 20+ Boeing challenges that we're marking **Free** through Summer of 2017.
+We created the **Core** challenge type to distinguish between our 5 Free DCs and other DCs that are marked as **Free** -- currently, we have the 20+ Boeing challenges that we're marking **Free** through Summer of 2017.
+
+**Core** DCs are the small set (currently 5) of Free DCs that we are promoting to users as a preview of CM. The list can be added to or changed any time by using this flag. 
 
 DCs marked as **Core** will automatically show up in the [Free Challenges filter] (https://www.curiositymachine.org/challenges/?free=1#challenges):
 
