@@ -1,1 +1,38 @@
+In the **Challenges** section of the admin, DCs have three flags that control which users will see the DC and where. 
+  
+
+![image](https://cloud.githubusercontent.com/assets/9704003/19496984/ad4f4820-954f-11e6-94e7-fb4b910da92d.png)  
+
+### Draft
+  
+DCs that are marked as **Draft** will have a URL you can use as a direct link, but they won't be visible to users from the [Challenges page](https://www.curiositymachine.org/challenges/). 
+
+Use **Draft** when you want to
+
+- add a new DC and view it on the site before publishing
+- share in progress DCs with the team or partners for feedback
+- create a DC that you want a direct link for, but don't want it to show up on the [Challenges page](https://www.curiositymachine.org/challenges/)
+
+### Free
+  
+**Free** DCs are accessible to all users, whether or not they are in a membership. If a DC is marked **Free**, all logged in users will be able to see the DC Inspiration page, the full EDP, and the Guide with Instructional and Content Videos. Students will be able to post their progress to the EDP, and Educators and Parents will be able to download the Educator Resources for the DC (if there are any). 
+
+  
+### Core
+
+We created the **Core** challenge type to distinguish between our 5 Free Challenges and other DCs that are marked as **Free** -- in particular, we have the Boeing challenges that we're marking Free through Summer of 2017. 
+
+DCs marked as **Core** will automatically show up in the [Free Challenges filter](https://www.curiositymachine.org/challenges/?free=1#challenges) 
+
+![image](https://cloud.githubusercontent.com/assets/9704003/19497149/950fe340-9550-11e6-95ec-77fda1663647.png)
+
+  
+
+### No Flag Selected
+  
+If none of these flags are selected, the DC will be visible on CM through the Challenge page & users will be able to see the [DC Inspiration Page](https://www.curiositymachine.org/challenges/111/) but will **not** be able to access the EDP or the Guide unless the DC is part of their membership. 
+  
+### Pro Tips
+  
 ![image](https://cloud.githubusercontent.com/assets/9704003/19486759/41d530d4-9525-11e6-98af-6a0e89449cb0.png)
+
