@@ -17,16 +17,26 @@ Use **Draft** when you want to
 
 ### Free
   
-**Free** DCs are accessible to all users, whether or not they are in a membership. If a DC is marked as **Free**, all logged in users will be able to see the DC Inspiration page, the full EDP, and the Guide with Instructional and Content Videos. Students will be able to post their progress to the EDP, and Educators and Parents will be able to download the Educator Resources for the DC (if there are any). 
+**Free** DCs are accessible to all users, whether or not they are in a membership. If a DC is marked as **Free**, all logged in users will have access to: 
+
+- the DC Inspiration page
+- all EDP pages
+- the Guide with Instructional and Content Videos
+- Educator Resources for the DC (Educators, Parents)
+- post progress in the EDP (Students)  
+
+_Example: we are designating the Boeing DCs as **Free** through Summer 2017 so that they are open to non-membership accounts_
 
   
   
   
 ### Core
 
-We created the **Core** challenge type to distinguish between our 5 Free DCs and other DCs that are marked as **Free** -- currently, we have the 20+ Boeing challenges that we're marking **Free** through Summer of 2017.
+We created the **Core** challenge type to distinguish between our "5 Free DCs" and other DCs that are marked as **Free**. **Core** is an additional flag that you can add to a **Free** DC. 
 
-**Core** DCs are the small set (currently 5) of Free DCs that we are promoting to users as a preview of CM. The list can be added to or changed any time by using this flag. 
+**Core** DCs are the small set (currently 5) of "Free DCs" that we are promoting to users as a preview of CM. The list can be added to or changed any time by using this flag. 
+
+_Example: we are designating the "5 Free DCs" as **Free** and **Core**; we're marking the Boeing DCs as only **Free**_
 
 DCs marked as **Core** will automatically show up in the [Free Challenges filter] (https://www.curiositymachine.org/challenges/?free=1#challenges):
 
@@ -37,7 +47,10 @@ DCs marked as **Core** will automatically show up in the [Free Challenges filter
 
 ### No Flag Selected
   
-If none of these flags are selected, the DC will be visible on CM through the [Challenges page](https://www.curiositymachine.org/challenges/) & users will be able to see the [DC Inspiration Page](https://www.curiositymachine.org/challenges/111/). Users will **not** be able to access the EDP or the Guide unless the DC is part of their membership. 
+If none of these flags are selected....
+- the DC will be visible on CM through the [Challenges page](https://www.curiositymachine.org/challenges/)
+- all users will be able to see the [DC Inspiration Page](https://www.curiositymachine.org/challenges/111/)
+- users will **not** be able to access the EDP or the Guide unless the DC is part of their membership 
   
 ### Pro Tips
   
