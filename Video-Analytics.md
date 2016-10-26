@@ -14,9 +14,9 @@ We have videos displayed in (at least) three ways on the site as of writing this
 
 Here's a rough summary with approximate dates: 
 
-* December 2014: we added tracked basic play/pause/ended type events on mediaelement.js videos
-* May 2016: we started taking videos out of mediaelement.js and moving them to `<video>` tags, so the tracking stopped for those
-* October 2016: now we track explicitly marked videos through [`ga-track.js`][ga-track.js] currently active on inspiration videos, like [so][inspiration-vid-tracking]
+* **December 2014:** we added tracked basic play/pause/ended type events on mediaelement.js videos
+* **May 2016:** we started taking videos out of mediaelement.js and moving them to `<video>` tags, so the tracking stopped for those
+* **October 2016:** now we track explicitly marked videos through [`ga-track.js`][ga-track.js] currently active on inspiration videos, like [so][inspiration-vid-tracking]
 * We're working to add Youtube embed tracking in, through the [Youtube player API][Youtube-api]
 * And we're intending to refine the events tracked as we learn what it is we want to learn from video analytics
 
