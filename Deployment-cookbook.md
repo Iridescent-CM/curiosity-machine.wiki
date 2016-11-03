@@ -142,3 +142,59 @@ technovation-test     info@technovationchallenge.org
 ```
 
 Heroku app names don't vary from person to person, like git remote names can.
+
+## run jobs on an environment without a worker dyno
+
+For all the commands about to be discussed, you can run them as-is to do it locally, or use `heroku run -a appname` to run them remotely on app `appname`.
+
+First, it's important to realize that your environment might have a lot of pending jobs, depending on long it has existed and been in use, queuing up jobs with no way to run them. You may want to first view the pending jobs to be sure you're okay running them all:
+
+```shellsession
+$ python manage.py flushjobs --dry-run      # the --dry-run flag means "don't actually flush the jobs"
+-----
+<Job f325d125-681c-46d1-96a0-f6dc74eb5610: cmemails.mandrill.send_template(template_name='mentor-student-responded-to-feedback', to=<User: mentor_DjAUlLnfNZiu>, merge_vars={'studentname': 'student_NuRDBHSplavf', 'progress_url': 'localhost:8000/challenges/19/student_NuRDBHSplavf/test/'})>
+-----
+...
+-----
+<Job 88ad4cd7-12fc-466d-9609-f14d313ea857: cmemails.mandrill.send_template(template_name='mentor-student-responded-to-feedback', to=<User: mentor_DjAUlLnfNZiu>, merge_vars={'studentname': 'student_NuRDBHSplavf', 'progress_url': 'localhost:8000/challenges/19/student_NuRDBHSplavf/test/'})>
+-----
+Flushing 31 jobs.
+```
+
+If not, you can throw away all the pending jobs. Unfortunately that might mean you have to throw away the job you were hoping to run as well. There's currently not an easy way around that.
+
+```shellsession
+$ python manage.py flushjobs
+-----
+<Job f325d125-681c-46d1-96a0-f6dc74eb5610: cmemails.mandrill.send_template(template_name='mentor-student-responded-to-feedback', to=<User: mentor_DjAUlLnfNZiu>, merge_vars={'studentname': 'student_NuRDBHSplavf', 'progress_url': 'localhost:8000/challenges/19/student_NuRDBHSplavf/test/'})>
+-----
+...
+-----
+<Job 88ad4cd7-12fc-466d-9609-f14d313ea857: cmemails.mandrill.send_template(template_name='mentor-student-responded-to-feedback', to=<User: mentor_DjAUlLnfNZiu>, merge_vars={'studentname': 'student_NuRDBHSplavf', 'progress_url': 'localhost:8000/challenges/19/student_NuRDBHSplavf/test/'})>
+-----
+Flushing 31 jobs.
+$ python manage.py flushjobs
+0 jobs scheduled.
+```
+
+Once you're ready to run the jobs in the queue, `django-rq` provides a helpful management command for just that:
+```shellsession
+$ python manage.py rqworker --burst            # --burst says to process all jobs then exit
+severity=INFO logger=rq.worker message="RQ worker started, version 0.4.6"
+severity=INFO logger=rq.worker message=""
+severity=INFO logger=rq.worker message="*** Listening on ..."
+severity=INFO logger=rq.worker message="default: cmemails.mandrill.send_template(merge_vars={'studentname': 'yay'}, to=<User: yay>, template_name='student-welcome') (9f54cc1f-49ff-4cfd-85a4-5f3e8294a3ca)"
+severity=INFO logger=requests.packages.urllib3.connectionpool message="Starting new HTTPS connection (1): mandrillapp.com"
+severity=INFO logger=rq.worker message="Job OK"
+severity=INFO logger=rq.worker message="Result is kept for 500 seconds."
+severity=INFO logger=rq.worker message=""
+severity=INFO logger=rq.worker message="*** Listening on ..."
+severity=INFO logger=rq.worker message="default: cmemails.mailchimp.subscribe(<User: yay>) (ad1a8d53-b917-4452-8541-ff647bbc4d7b)"
+severity=INFO logger=cmemails.mailchimp message="No mailing list configured for user type student (user=yay)"
+severity=INFO logger=rq.worker message="Job OK"
+severity=INFO logger=rq.worker message="Result is kept for 500 seconds."
+severity=INFO logger=rq.worker message=""
+severity=INFO logger=rq.worker message="*** Listening on ..."
+```
+
+Your output will vary depending on the jobs pending.
