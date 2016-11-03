@@ -145,7 +145,7 @@ Heroku app names don't vary from person to person, like git remote names can.
 
 ## run jobs on an environment without a worker dyno
 
-For all the commands about to be discussed, you can run them as-is to do it locally, or use `heroku run -a appname` to run them remotely on app `appname`.
+For all the commands about to be discussed, you can run them as-is to do it locally, or use `heroku run -a appname <cmd>` to run them remotely on app `appname`, with the actual command subbed in for `<cmd>` of course.
 
 First, it's important to realize that your environment might have a lot of pending jobs, depending on long it has existed and been in use, queuing up jobs with no way to run them. You may want to first view the pending jobs to be sure you're okay running them all:
 
