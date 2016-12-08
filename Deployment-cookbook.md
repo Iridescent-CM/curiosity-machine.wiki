@@ -207,6 +207,8 @@ Feature flags are just environment variables with the convention that the variab
 
 There are lots of ways to set environment variables depending on your OS and/or shell, and it differs depending on whether you're setting them locally or remotely. If the following advice doesn't work, you'll have to look up a reference for how to do it in your particular environment.
 
+### Locally
+#### From command-line
 If you're trying to set a variable locally (and you don't want to more permanently override it in `local.py`) try specifying it at the start of the relevant command like so:
 
 ```console
@@ -221,16 +223,24 @@ $ ENABLE_MY_COOL_FEATURE=1 python manage.py runserver    # run server with cool 
 $ ENABLE_MY_COOL_FEATURE= python manage.py runserver     # run server with cool feature off
 ```
 
-If that isn't working, check that you're not clobbering the value in your `local.py`. Using the `python manage.py diffsettings` command may help you debug the final value a given setting is seeing in the app.
+#### Set local default
 
-In Heroku, you can set environment parameters through the toolbelt or the web interface. On the web, navigate to the app in Heroku, then go to `Settings > Config variables` and click `Reveal Config Vars`. You can then add, delete, or modify the variables. Note that doing so restarts the server.
+Edit `local.py` to provide default values for anything in `settings.py`.
 
-Through the toolbelt, `heroku config -s -a appname` will show you the full environment that app `appname` is running with. `heroku config -h` will get you started in understanding the further options to get, set, and unset config variables through that command.
-
-If you want to enable a feature flag locally by default, add the following to `curiositymachine/local.py`:
+For example, if you want to enable a feature flag locally by default, add the following to `curiositymachine/local.py`:
 
 ```python
 FEATURE_FLAGS = {
     "enable_my_cool_feature": True
 }
 ```
+
+#### Troubleshooting
+
+If something isn't working, check that you're not clobbering command-line values in your `local.py`. Also, using the `python manage.py diffsettings` command may help you debug the final value a given setting is seeing in the app.
+
+### Heroku
+
+In Heroku, you can set environment parameters through the toolbelt or the web interface. On the web, navigate to the app in Heroku, then go to `Settings > Config variables` and click `Reveal Config Vars`. You can then add, delete, or modify the variables. Note that doing so restarts the server.
+
+Through the toolbelt, `heroku config -s -a appname` will show you the full environment that app `appname` is running with. `heroku config -h` will get you started in understanding the further options to get, set, and unset config variables through that command.
