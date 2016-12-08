@@ -226,3 +226,11 @@ If that isn't working, check that you're not clobbering the value in your `local
 In Heroku, you can set environment parameters through the toolbelt or the web interface. On the web, navigate to the app in Heroku, then go to `Settings > Config variables` and click `Reveal Config Vars`. You can then add, delete, or modify the variables. Note that doing so restarts the server.
 
 Through the toolbelt, `heroku config -s -a appname` will show you the full environment that app `appname` is running with. `heroku config -h` will get you started in understanding the further options to get, set, and unset config variables through that command.
+
+If you want to enable a feature flag locally by default, add the following to `curiositymachine/local.py`:
+
+```python
+FEATURE_FLAGS = {
+    "enable_my_cool_feature": True
+}
+```
