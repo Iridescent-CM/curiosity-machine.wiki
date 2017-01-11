@@ -8,7 +8,7 @@ Need Staff access? Send Cat your request & username.
 - Create a Membership
 - [Add Existing Users to a Membership](https://github.com/Iridescent-CM/curiosity-machine/wiki/Add-Existing-Users-to-a-Membership)
 - Create Membership User Accounts with Spreadsheet Upload Tool
-- Activate / Deactivate a Membership
+- [Activate / Deactivate a Membership](https://github.com/Iridescent-CM/curiosity-machine/wiki/Activate---Deactivate-a-Membership)
 
 ## Challenges
 - Choose Order of DCs on Challenges Page
