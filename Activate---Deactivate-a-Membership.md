@@ -13,7 +13,7 @@ The **Active** box should be checked for any membership that is currently being 
 ### Deactivate a Membership
 Instead of deleting a membership, staff should uncheck the **Active** checkbox. When the checkbox is unchecked, the membership is **Inactive**. Users in that membership will not see membership features; their accounts will look like free user accounts. 
 
-We are working on a more comprehensive process for membership expiration and renewal. In the meantime, if staff needs to remove access to a membership for any reason, they should uncheck the **Active** checkbox rather than deleting users or data from the membership. 
+We are working on a more comprehensive process for membership expiration and renewal. In the meantime, if staff need to remove access to a membership for any reason, they should uncheck the **Active** checkbox rather than deleting users or data from the membership. 
 
 ### Filtering for Active/Inactive Memberships
 On the **Memberships** page, there is a filter that includes a "By Active" section: 
