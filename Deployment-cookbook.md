@@ -24,7 +24,7 @@ set git remote staging to https://git.heroku.com/curiositystaging.git
 ```
 ### If you want to run things locally...
 
-...follow the [README](https://github.com/Iridescent-CM/curiosity-machine#curiosity-machine). Ask questions and/or Google if it doesn't provide enough detail, which it probably won't at some step. Keeping detailed documentation accurate is a losing battle. 
+...follow the [README](https://github.com/Iridescent-CM/curiosity-machine#curiosity-machine). Ask questions and/or google if it doesn't provide enough detail, which it probably won't at some step. Keeping detailed documentation accurate is a losing battle. 
 
 ## get help statements from the command-line tools because I don't remember the syntax or I don't know what the flags or options are doing
 
