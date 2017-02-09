@@ -2,6 +2,30 @@ Cookbook of this variety, that is: https://goo.gl/epXVnK
 
 ### I want to...
 
+## set up my computer to be able to deploy
+
+This will act as a rough guide; the exact steps will vary from machine to machine. Mostly this section just tries to provide pointers and high-level info to get you started. Refer to the documentation for the relevant tools or platforms as necessary, or ask for help if you're stuck!
+
+### Initial tools
+
+You'll want [git](https://git-scm.com/downloads) and the [Heroku Toolbelt](https://devcenter.heroku.com/articles/heroku-cli), at the very least.
+
+### Check out the code
+
+[Clone the repo](https://help.github.com/articles/cloning-a-repository/) from GitHub to your computer.
+
+### Set up Heroku remotes
+
+[Set up remotes](https://devcenter.heroku.com/articles/git#creating-a-heroku-remote) for the Heroku environments you want to deploy to. You can name them as you seem fit, but here's a recommendation:
+
+```shellsession
+$ heroku git:remote -a curiositystaging -r staging
+set git remote staging to https://git.heroku.com/curiositystaging.git
+```
+### If you want to run things locally...
+
+...follow the [README](https://github.com/Iridescent-CM/curiosity-machine#curiosity-machine). Ask questions and/or Google if it doesn't provide enough detail, which it probably won't at some step. Keeping detailed documentation accurate is a losing battle. 
+
 ## get help statements from the command-line tools because I don't remember the syntax or I don't know what the flags or options are doing
 
 ### Git
