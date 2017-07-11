@@ -282,4 +282,6 @@ The general patterns was to
 * take a backup and note the backup name, just in case
 * and when nobody was on the site, or we were otherwise okay interrupting them, deploy
 
-For deployments with migrations we used to put the site in maintenance mode, though #1266 could make that redundant.
+For deployments with migrations we used to put the site in maintenance mode, though (#1266)[https://github.com/Iridescent-CM/curiosity-machine/issues/1266] could make that redundant. 
+
+Ultimately it would be nice to deploy much more quickly rather than doing this sort of extra release management work. We might consider deploying automatically off a branch and making heavier use of feature flags or such tactics to control when the changes actually appear.
