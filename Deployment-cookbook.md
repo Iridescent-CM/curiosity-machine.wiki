@@ -268,3 +268,18 @@ If something isn't working, check that you're not clobbering command-line values
 In Heroku, you can set environment parameters through the toolbelt or the web interface. On the web, navigate to the app in Heroku, then go to `Settings > Config variables` and click `Reveal Config Vars`. You can then add, delete, or modify the variables. Note that doing so restarts the server.
 
 Through the toolbelt, `heroku config -s -a appname` will show you the full environment that app `appname` is running with. `heroku config -h` will get you started in understanding the further options to get, set, and unset config variables through that command.
+
+## make a production release
+
+There are a few special considerations when deploying to production. The main one is that people might be using the site, and we don't want to interrupt their work if possible. Secondarily, we want to be able to roll back if things go horribly awry.
+
+For a long while now (as of 2017-07-11) I've been using https://github.com/Iridescent-CM/curiosity-machine/releases to document each release. Because we were deploying once every couple of weeks, it was easy to forget what was about to go live and whether special migrations or commands or config needed to be considered, so writing up release notes long-form was good preparation for that.
+
+The general patterns was to
+* include a diff of the SHA going live against the currently live SHA
+* inspect that diff for migrations, additional config that needs adding/changing/removing
+* check for 3rd party changes like Google Analytics settings or Mailchimp/Mandrill template promotions
+* take a backup and note the backup name, just in case
+* and when nobody was on the site, or we were otherwise okay interrupting them, deploy
+
+For deployments with migrations we used to put the site in maintenance mode, though #1266 could make that redundant.
