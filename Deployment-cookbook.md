@@ -233,7 +233,7 @@ There are lots of ways to set environment variables depending on your OS and/or 
 
 ### Locally
 #### From command-line
-If you're trying to set a variable locally (and you don't want to more permanently override it in `local.py`) try specifying it at the start of the relevant command like so:
+If you're trying to set a variable locally (and you don't want to more permanently override it in `.env`) try specifying it at the start of the relevant command like so:
 
 ```console
 $ DEBUG_TOOLBAR=1 python manage.py runserver    # run server with debug toolbar on
@@ -249,19 +249,17 @@ $ ENABLE_MY_COOL_FEATURE= python manage.py runserver     # run server with cool 
 
 #### Set local default
 
-Edit `local.py` to provide default values for anything in `settings.py`.
+Edit your `.env` to provide default values for things pulled from the environment in `settings.py`.
 
-For example, if you want to enable a feature flag locally by default, add the following to `curiositymachine/local.py`:
+For example, if you want to enable a feature flag locally by default, add the following to your `.env`:
 
-```python
-FEATURE_FLAGS = {
-    "enable_my_cool_feature": True
-}
+```
+ENABLE_MY_COOL_FEATURE=1
 ```
 
 #### Troubleshooting
 
-If something isn't working, check that you're not clobbering command-line values in your `local.py`. Also, using the `python manage.py diffsettings` command may help you debug the final value a given setting is seeing in the app.
+If something isn't working, check that you're not clobbering command-line values in your `.env`. Also, using the `python manage.py diffsettings` command may help you debug the final value a given setting is seeing in the app.
 
 ### Heroku
 
