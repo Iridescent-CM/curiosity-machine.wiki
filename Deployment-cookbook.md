@@ -2,6 +2,71 @@ Cookbook of this variety, that is: https://goo.gl/epXVnK
 
 ### I want to...
 
+## make a production release
+
+### Quick reference
+
+The basic steps are:
+1. Review a diff of what you’re going to deploy
+2. Document the diff and your release plan in a Release.
+3. Follow your deployment script verbatim.
+4. Confirm your deployment
+5. Update Huboard
+
+### Details
+#### Determining what you’re going to deploy
+The convention we follow is that work merged to `develop` is immediately deployed to staging. When one of those deployments is 100% approved on staging, it can optionally be deployed to production as well. That means your deployment should only involve pushing some commit on `develop` to our production environment, most likely the current `HEAD` commit.
+
+Think twice before doing a hotfix or complicated merge. Usually it’s better to make `develop` look how you need it to look, let that go to staging, test, then deploy to production.
+
+#### Review a diff
+Look over a diff of your intended deployment. Think about things like:
+* Are these the changes I’m intending to go live?
+* Do I need to set or remove any settings ahead of time?
+* Do emails need to be promoted to production?
+* Do I have any really scary data migrations to think about?
+* Do I need a maintenance window?
+
+#### Create a Release in GitHub
+Open a new [release](https://github.com/Iridescent-CM/curiosity-machine/releases) and document your plan there. Try to copy the conventions of other recent deployments, or use the following conventions:
+
+* **tag**: `YYYYMMDD[a-z]` is perfectly reasonable. 
+* **title**: right now, "Iteration X release Y" is a great option
+* **description**: see below
+
+Include the following at a minimum:
+* A link to a diff of what you’re about to deploy. Use tags or SHAs, **not** branch names or `HEAD`. Preferably use the tags associated with each release.
+* Your deployment commands. These should be almost verbatim, with maybe the following exception. We’re still a private repo, but I recommend substituting “...” in the release notes in place of sensitive config like API keys in case we ever switch to public.
+* Document any additional steps you know you have to take, e.g. changing a scheduler job.
+* Document settings changes you’re going to make, if you don’t have that as one of your commands.
+* Once you’ve begun deploying and taken your backup, note the number in the release.
+
+It’s easier to under-document than over-document.
+
+Somewhere in the description, write out your plan; the literal commands you’re going to run, verbatim. A simple deployment plan will probably have two commands (backup and code push), e.g.
+
+```
+heroku pg:backups capture DATABASE_URL -a curiositymachine
+git push production 70caef2:master
+```
+
+Migrations and collecting statics happens automatically as part of every deployment. More complicated deployment plans can involve setting or unsetting config, running other management commands at deployment time, or setting and unsetting a Heroku maintenance window. It all depends on what’s going live.
+
+Final note, in case it needs to be said: **Don’t copy commands from this doc or from past releases without understanding them.** It’s a prerequisite to doing deployments that you understand your tools and have the appropriate accounts and configuration. If you’re unsure of anything, practice in staging or somewhere else.
+
+#### Deploy
+Follow your script! This part should be reasonably brain-dead if everything goes okay. 
+
+Update the release with any final notes: the backup id you took, console output that might be useful later, etc. 
+
+Move the appropriate tickets on Huboard.
+
+Check the site, if you can, to see that you’re code is live. Watch the logs in `#dev-robots` for a while, or get in Papertrail. Convince yourself the deployment succeeded before you walk away from the computer.
+
+#### If something goes wrong…
+There are no catch-all instructions if something goes wrong. Heroku offers rollback features, but they don’t roll back migrations or other external state. You’ll have to figure out what happened and come up with a troubleshooting plan. In the worst case, rolling back code and restoring the database backup you took may be the final safety net.
+
+
 ## set up my computer to be able to deploy
 
 This will act as a rough guide; the exact steps will vary from machine to machine. Mostly this section just tries to provide pointers and high-level info to get you started. Refer to the documentation for the relevant tools or platforms as necessary, or ask for help if you're stuck!
@@ -267,19 +332,3 @@ In Heroku, you can set environment parameters through the toolbelt or the web in
 
 Through the toolbelt, `heroku config -s -a appname` will show you the full environment that app `appname` is running with. `heroku config -h` will get you started in understanding the further options to get, set, and unset config variables through that command.
 
-## make a production release
-
-There are a few special considerations when deploying to production. The main one is that people might be using the site, and we don't want to interrupt their work if possible. Secondarily, we want to be able to roll back if things go horribly awry.
-
-For a long while now (as of 2017-07-11) I've been using https://github.com/Iridescent-CM/curiosity-machine/releases to document each release. Because we were deploying once every couple of weeks, it was easy to forget what was about to go live and whether special migrations or commands or config needed to be considered, so writing up release notes long-form was good preparation for that.
-
-The general patterns was to
-* include a diff of the SHA going live against the currently live SHA
-* inspect that diff for migrations, additional config that needs adding/changing/removing
-* check for 3rd party changes like Google Analytics settings or Mailchimp/Mandrill template promotions
-* take a backup and note the backup name, just in case
-* and when nobody was on the site, or we were otherwise okay interrupting them, deploy
-
-For deployments with migrations we used to put the site in maintenance mode, though [#1266](https://github.com/Iridescent-CM/curiosity-machine/issues/1266) could make that redundant. 
-
-Ultimately it would be nice to deploy much more quickly rather than doing this sort of extra release management work. We might consider deploying automatically off a branch and making heavier use of feature flags or such tactics to control when the changes actually appear.
