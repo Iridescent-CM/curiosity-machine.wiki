@@ -7,7 +7,7 @@
 - Upload a new template
 - Add a role: Parent or Guardian
 - When editing doc:
-- * New **textbox** for username
+* New **textbox** for username
 - - - Assign to: Sender
 - - - Merge Field: Curiosity Machine Username
 - - - API ID: username
