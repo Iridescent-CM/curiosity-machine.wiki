@@ -8,13 +8,13 @@
 - Add a role: Parent or Guardian
 - When editing doc:
 1. New **textbox** for username
-- - - Assign to: Sender
-- - - Merge Field: Curiosity Machine Username
-- - - API ID: username
+- Assign to: Sender
+- Merge Field: Curiosity Machine Username
+- API ID: username
 2. New **textbox** for email address
-- - - Assign to: Sender
-- - - Merge Field: Email Address
-- - - API ID: email
+- Assign to: Sender
+- Merge Field: Email Address
+- API ID: email
 3. Insert other fields as needed assigned to: Parent or guardian 
 
 
