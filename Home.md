@@ -15,6 +15,8 @@ Need Staff access? Send Cat your request & username.
 - [Set DCs to Draft, Free, or Core](https://github.com/Iridescent-CM/curiosity-machine/wiki/Set-DCs-to-Draft,-Free,-and-Core)
 
 
+## HelloSign
+- [How to update the consent form for students](https://github.com/Iridescent-CM/curiosity-machine/wiki/HelloSign#how-to-update-the-consent-form-for-students)
 
 
 
