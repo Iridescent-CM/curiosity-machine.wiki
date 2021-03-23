@@ -7,15 +7,15 @@
 - Upload a new template
 - Add a role: Parent or Guardian
 - When editing doc:
-* New **textbox** for username
+1. New **textbox** for username
 - - - Assign to: Sender
 - - - Merge Field: Curiosity Machine Username
 - - - API ID: username
-- - New **textbox** for email address
+2. New **textbox** for email address
 - - - Assign to: Sender
 - - - Merge Field: Email Address
 - - - API ID: email
-- - Insert other fields as needed assigned to: Parent or guardian 
+3. Insert other fields as needed assigned to: Parent or guardian 
 
 
 #### In Heroku:
